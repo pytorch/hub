@@ -13,7 +13,7 @@ github-id: ultralytics/yolov5
 featured_image_1: ultralytics_yolov5_img1.png
 featured_image_2: ultralytics_yolov5_img2.png
 accelerator: cuda-optional
-demo-model-link: https://hub.ultralytics.com/projects/DnIqQCdlI37oliWBAoQJ
+demo-model-link: https://platform.ultralytics.com/ultralytics/yolov5
 ---
 
 ## Before You Start
